@@ -11,6 +11,7 @@
     "geom:bbox":"-0.216067,51.483807,-0.111057,51.539814",
     "geom:latitude":51.513445,
     "geom:longitude":-0.160438,
+    "gn:population":247614,
     "iso:country":"GB",
     "label:eng_x_preferred_longname":[
         "City of Westminster London Boro"
@@ -21,6 +22,13 @@
     "lbl:latitude":51.518569,
     "lbl:longitude":-0.169963,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3333218: \"3333218 | City of Westminster | alternatenames City of Westminster,WSM,Westminster | 51.51291 | -0.15895 | A | ADM3 | GB | population 247614\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3333218"
+        }
+    ],
     "mps:latitude":51.518569,
     "mps:longitude":-0.169963,
     "mz:hierarchy_label":0,
@@ -193,6 +201,7 @@
     "reversegeo:longitude":-0.170857,
     "src:geom":"os",
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "wof:belongsto":[
         1880762729,
         102191581,
@@ -224,10 +233,12 @@
         }
     ],
     "wof:id":1880771829,
-    "wof:lastmodified":1700726069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Westminster",
     "wof:parent_id":1880762179,
     "wof:placetype":"county",
+    "wof:population":247614,
+    "wof:population_rank":10,
     "wof:repo":"whosonfirst-data-admin-gb",
     "wof:superseded_by":[],
     "wof:supersedes":[],

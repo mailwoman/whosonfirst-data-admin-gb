@@ -11,6 +11,7 @@
     "geom:bbox":"-0.026373,51.4237,0.124191,51.513578",
     "geom:latitude":51.474431,
     "geom:longitude":0.055569,
+    "gn:population":279766,
     "iso:country":"GB",
     "label:eng_x_preferred_longname":[
         "Greenwich London Boro"
@@ -21,6 +22,13 @@
     "lbl:latitude":51.469125,
     "lbl:longitude":0.054449,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3333147: \"3333147 | Greenwich | alternatenames include London Borough of Greenwich | 51.45 | 0.05 | A | ADM3 | GB | population 279766\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3333147"
+        }
+    ],
     "mps:latitude":51.469125,
     "mps:longitude":0.054449,
     "mz:hierarchy_label":0,
@@ -205,6 +213,7 @@
     "reversegeo:longitude":0.051621,
     "src:geom":"os",
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "wof:belongsto":[
         1880762729,
         102191581,
@@ -236,10 +245,12 @@
         }
     ],
     "wof:id":1880771857,
-    "wof:lastmodified":1700726074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Greenwich",
     "wof:parent_id":1880762179,
     "wof:placetype":"county",
+    "wof:population":279766,
+    "wof:population_rank":10,
     "wof:repo":"whosonfirst-data-admin-gb",
     "wof:superseded_by":[],
     "wof:supersedes":[],

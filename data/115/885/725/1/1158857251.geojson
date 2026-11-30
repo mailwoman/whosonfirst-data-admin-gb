@@ -21,6 +21,12 @@
     "lbl:latitude":51.448717,
     "lbl:longitude":-0.170615,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1880771819 name=Wandsworth: \"The ancestors table gives every London record the county Lambeth; the London Borough of Wandsworth is its own district and its county record exists.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":51.448717,
     "mps:longitude":-0.170615,
     "mz:hierarchy_label":1,
@@ -95,14 +101,13 @@
     ],
     "src:lbl_centroid":"mapshaper",
     "wof:belongsto":[
-        1880762729,
-        102191581,
         85633159,
-        1880762179,
-        404227469,
-        101750367,
+        102191581,
         136253055,
-        1880771825
+        404227469,
+        1880762179,
+        1880762729,
+        1880771819
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -123,18 +128,17 @@
             "borough_id":1158857251,
             "continent_id":102191581,
             "country_id":85633159,
-            "county_id":1880771825,
+            "county_id":1880771819,
             "empire_id":136253055,
-            "locality_id":101750367,
             "macrocounty_id":1880762179,
             "macroregion_id":404227469,
             "region_id":1880762729
         }
     ],
     "wof:id":1158857251,
-    "wof:lastmodified":1699951690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wandsworth",
-    "wof:parent_id":101750367,
+    "wof:parent_id":1880771819,
     "wof:placetype":"borough",
     "wof:repo":"whosonfirst-data-admin-gb",
     "wof:superseded_by":[],

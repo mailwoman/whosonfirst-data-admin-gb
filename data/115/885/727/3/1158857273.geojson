@@ -11,6 +11,7 @@
     "geom:bbox":"-0.104483415257,51.5198187958,-0.0165082234593,51.5777860114",
     "geom:latitude":51.55227,
     "geom:longitude":-0.063292,
+    "gn:population":273526,
     "iso:country":"GB",
     "label:eng_x_preferred_longname":[
         "Hackney London Boro"
@@ -21,6 +22,22 @@
     "lbl:latitude":51.554361,
     "lbl:longitude":-0.062632,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3333148: \"3333148 | Hackney | alternatenames HCK,Hackney,London Borough of Hackney | 51.53333 | -0.08333 | A | ADM3 | GB | population 273526\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3333148"
+        },
+        {
+            "citation":"GeoNames row 3333148: \"3333148 | Hackney | alternatenames HCK,Hackney,London Borough of Hackney | 51.53333 | -0.08333 | A | ADM3 | GB | population 273526\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3333148"
+        },
+        {
+            "citation":"Mailwoman gazetteer row spr id=1880771865 name=Hackney: \"The ancestors table gives every London record the county Lambeth; the London Borough of Hackney is its own district and its county record exists.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":51.554361,
     "mps:longitude":-0.062632,
     "mz:hierarchy_label":1,
@@ -76,19 +93,20 @@
         "gbr-datalondon"
     ],
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "wof:belongsto":[
-        1880762729,
-        102191581,
         85633159,
-        1880762179,
-        404227469,
-        101750367,
+        102191581,
         136253055,
-        1880771825
+        404227469,
+        1880762179,
+        1880762729,
+        1880771865
     ],
     "wof:breaches":[],
     "wof:concordances":{
         "digitalenvoy:region_code":28403,
+        "gn:id":3333148,
         "os:census_code":"E09000012"
     },
     "wof:concordances_official":"os:census_code",
@@ -105,19 +123,20 @@
             "borough_id":1158857273,
             "continent_id":102191581,
             "country_id":85633159,
-            "county_id":1880771825,
+            "county_id":1880771865,
             "empire_id":136253055,
-            "locality_id":101750367,
             "macrocounty_id":1880762179,
             "macroregion_id":404227469,
             "region_id":1880762729
         }
     ],
     "wof:id":1158857273,
-    "wof:lastmodified":1699951694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hackney",
-    "wof:parent_id":101750367,
+    "wof:parent_id":1880771865,
     "wof:placetype":"borough",
+    "wof:population":273526,
+    "wof:population_rank":10,
     "wof:repo":"whosonfirst-data-admin-gb",
     "wof:superseded_by":[],
     "wof:supersedes":[

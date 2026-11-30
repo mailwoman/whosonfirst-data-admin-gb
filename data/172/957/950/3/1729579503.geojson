@@ -12,6 +12,13 @@
     "iso:country":"GB",
     "lbl:latitude":53.332371,
     "lbl:longitude":-2.705771,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2638960: \"Runcorn\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2638960"
+        }
+    ],
     "mps:latitude":53.332371,
     "mps:longitude":-2.705771,
     "mz:hierarchy_label":1,
@@ -31,6 +38,9 @@
         1360698991
     ],
     "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":2638960
+    },
     "wof:country":"GB",
     "wof:geomhash":"2873e9ce179210e4dbe050826de365f8",
     "wof:hierarchy":[
@@ -53,7 +63,7 @@
     "wof:lang_x_spoken":[
         "eng"
     ],
-    "wof:lastmodified":1699948811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Runcorn",
     "wof:parent_id":1729579505,
     "wof:placetype":"locality",
