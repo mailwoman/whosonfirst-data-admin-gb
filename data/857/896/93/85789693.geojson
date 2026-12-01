@@ -15,12 +15,6 @@
     "lbl:latitude":51.516356,
     "lbl:longitude":-0.174591,
     "lbl:max_zoom":18.0,
-    "mailwoman:sources":[
-        {
-            "citation":"Mailwoman gazetteer row spr id=1880771829 name=Westminster: \"The ancestors table lists county Lambeth although the record's own borough ancestor is Westminster, which is not in Lambeth.\"",
-            "property":"wof:parent_id"
-        }
-    ],
     "mps:latitude":51.517212,
     "mps:longitude":-0.173694,
     "mz:hierarchy_label":1,
@@ -208,13 +202,15 @@
     "src:lbl_centroid":"mz",
     "wd:wordcount":2067,
     "wof:belongsto":[
-        85633159,
-        102191581,
-        136253055,
-        404227469,
-        1880762179,
         1880762729,
-        1880771829
+        102191581,
+        1880762179,
+        85633159,
+        404227469,
+        101750367,
+        136253055,
+        1158857245,
+        1880771825
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -232,10 +228,12 @@
     "wof:geomhash":"8908aad4021202b856c775323800fb51",
     "wof:hierarchy":[
         {
+            "borough_id":1158857245,
             "continent_id":102191581,
             "country_id":85633159,
-            "county_id":1880771829,
+            "county_id":1880771825,
             "empire_id":136253055,
+            "locality_id":101750367,
             "macrocounty_id":1880762179,
             "macroregion_id":404227469,
             "neighbourhood_id":85789693,
@@ -248,7 +246,7 @@
     ],
     "wof:lastmodified":1796066469,
     "wof:name":"Paddington",
-    "wof:parent_id":1880771829,
+    "wof:parent_id":1158857245,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-gb",
     "wof:superseded_by":[],

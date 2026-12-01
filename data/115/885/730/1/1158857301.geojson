@@ -26,10 +26,6 @@
             "citation":"GeoNames row 2651817: \"Croydon\"",
             "property":"wof:concordances",
             "url":"https://www.geonames.org/2651817"
-        },
-        {
-            "citation":"Mailwoman gazetteer row spr id=1880771797 name=Croydon: \"The ancestors rows put Croydon inside the county record for Lambeth, a different London borough south of the Thames, while a county record named Croydon exists at the same point.\"",
-            "property":"wof:parent_id"
         }
     ],
     "mps:latitude":51.363266,
@@ -127,13 +123,14 @@
     ],
     "src:lbl_centroid":"mapshaper",
     "wof:belongsto":[
-        85633159,
-        102191581,
-        136253055,
-        404227469,
-        1880762179,
         1880762729,
-        1880771797
+        102191581,
+        85633159,
+        1880762179,
+        404227469,
+        101750367,
+        136253055,
+        1880771825
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -155,8 +152,9 @@
             "borough_id":1158857301,
             "continent_id":102191581,
             "country_id":85633159,
-            "county_id":1880771797,
+            "county_id":1880771825,
             "empire_id":136253055,
+            "locality_id":101750367,
             "macrocounty_id":1880762179,
             "macroregion_id":404227469,
             "region_id":1880762729
@@ -165,7 +163,7 @@
     "wof:id":1158857301,
     "wof:lastmodified":1796066469,
     "wof:name":"Croydon",
-    "wof:parent_id":1880771797,
+    "wof:parent_id":101750367,
     "wof:placetype":"borough",
     "wof:repo":"whosonfirst-data-admin-gb",
     "wof:superseded_by":[],
